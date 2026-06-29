@@ -1,0 +1,29 @@
+[
+    {
+        "name": "Prashant",
+        "age": 19,
+        "email": "prashant@gmail.com",
+        "pin": 1726,
+        "account_number": 5984083,
+        "ifsc_code": "BANK0001",
+        "balance": 770
+    },
+    {
+        "name": "Ravi",
+        "age": 18,
+        "email": "ravibera@gmail.com",
+        "pin": 7718,
+        "account_number": 3445451,
+        "ifsc_code": "BANK3885",
+        "balance": 700
+    },
+    {
+        "name": "Karmur Gogan Sajanbhai",
+        "age": 21,
+        "email": "gogankarmur77@gmail.com",
+        "pin": 718,
+        "account_number": 3335354,
+        "ifsc_code": "BANK4298",
+        "balance": 77
+    }
+]
